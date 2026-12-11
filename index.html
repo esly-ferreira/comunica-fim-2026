@@ -1,0 +1,2087 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retrospectiva 2026 e Planejamento Estratégico 2027 — T.I. | Gestão de Projetos</title>
+  <meta name="description" content="Retrospectiva 2026 e Planejamento Estratégico 2027 — S.P.A. Saúde — T.I. | Gestão de Projetos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+  </style>
+  <link rel="stylesheet" href="style.css?v=7slides">
+  <link rel="stylesheet" href="fundo/DotGrid.css">
+  <link rel="stylesheet" href="backgroudcard/Lightfall.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#cover">Ir para a capa</a>
+
+  <!-- ======================================================================
+       PAINEL PRINCIPAL — LINHA DO TEMPO ESPACIAL (7 TELAS COMO CARDS)
+       ====================================================================== -->
+  <!-- ======================================================================
+       CAPA DE ABERTURA — ANTES DA LINHA DO TEMPO
+       ====================================================================== -->
+  <section class="deck-cover" id="cover" aria-labelledby="cover-title">
+    <div class="cover-atmosphere" aria-hidden="true"></div>
+    <div class="cover-aurora" aria-hidden="true"></div>
+    <div class="cover-horizon" aria-hidden="true"></div>
+    <div class="cover-beam" aria-hidden="true"></div>
+    <div class="cover-grain" aria-hidden="true"></div>
+    <div class="cover-veil" aria-hidden="true"></div>
+    <div class="cover-frame" aria-hidden="true">
+      <span class="cover-corner cover-corner--tl"></span>
+      <span class="cover-corner cover-corner--tr"></span>
+      <span class="cover-corner cover-corner--bl"></span>
+      <span class="cover-corner cover-corner--br"></span>
+    </div>
+
+    <div class="cover-stage">
+      <p class="cover-brand">
+        <img class="brand-logo brand-logo--cover" src="imgs/logo-claro.png" alt="S.P.A. Saúde — O Plano de Saúde do Produtor Rural" width="420" height="160">
+      </p>
+
+      <p class="cover-kicker">T.I. · Gestão de Projetos</p>
+
+      <h1 id="cover-title" class="cover-title">
+        <span class="cover-title-line">Retrospectiva</span>
+        <span class="cover-orb" aria-hidden="true"></span>
+        <span class="cover-title-year">
+          <span class="cover-year-digit">2</span><span class="cover-year-digit">0</span><span class="cover-year-digit">2</span><span class="cover-year-digit">6</span>
+        </span>
+      </h1>
+
+      <p class="cover-subtitle">
+        Do acompanhamento à governança estratégica.<br>
+        O ciclo que prepara 2027.
+      </p>
+
+      <div class="cover-actions">
+        <button type="button" class="cover-enter" id="cover-enter">
+          <span>Entrar na jornada</span>
+          <span class="cover-enter-arrow" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="cover-fullscreen" id="cover-fullscreen" aria-pressed="false">
+          <svg class="cover-fullscreen__icon cover-fullscreen__icon--enter" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M3.5 7.5V3.5H7.5" />
+            <path d="M16.5 7.5V3.5H12.5" />
+            <path d="M3.5 12.5V16.5H7.5" />
+            <path d="M16.5 12.5V16.5H12.5" />
+          </svg>
+          <svg class="cover-fullscreen__icon cover-fullscreen__icon--exit" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" hidden>
+            <path d="M7.5 3.5V7.5H3.5" />
+            <path d="M12.5 3.5V7.5H16.5" />
+            <path d="M7.5 16.5V12.5H3.5" />
+            <path d="M12.5 16.5V12.5H16.5" />
+          </svg>
+          <span class="cover-fullscreen__label">Tela cheia</span>
+        </button>
+      </div>
+    </div>
+
+    <p class="cover-hint" aria-hidden="true">Pressione Enter</p>
+  </section>
+
+  <section class="timeline-hub" id="timeline" aria-labelledby="timeline-hub-title" hidden>
+    <div class="hub-room-glow" aria-hidden="true"></div>
+
+    <div class="timeline-window">
+      <div class="timeline-window-glow" aria-hidden="true"></div>
+
+      <header class="timeline-topbar">
+        <div class="timeline-brand">
+          <img class="brand-logo brand-logo--hub" src="imgs/logo-claro.png" alt="S.P.A. Saúde" width="180" height="68">
+          <div class="timeline-titles">
+            <h1 id="timeline-hub-title" class="timeline-heading">Retrospectiva 2026 &amp; Planejamento 2027</h1>
+            <p class="timeline-subheading">T.I. | Gestão de Projetos</p>
+          </div>
+        </div>
+      </header>
+
+      <!-- Trilha horizontal com curva orgânica contínua conectando os 7 cards -->
+      <div class="timeline-track" tabindex="0" aria-label="Linha do tempo horizontal dos 7 slides — role para os lados e selecione um card">
+        <div class="timeline-canvas">
+          <div id="timeline-dotgrid" class="dot-grid" aria-hidden="true"></div>
+          <svg class="hub-spline" viewBox="0 0 3150 540" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M -40 245
+                 C 120 430, 300 465, 480 375
+                 C 680 270, 790 115, 980 145
+                 C 1170 175, 1280 415, 1480 385
+                 C 1680 355, 1790 120, 1990 155
+                 C 2190 190, 2320 415, 2520 380
+                 C 2720 345, 2860 130, 3180 240" stroke="url(#hubSplineGrad)" stroke-width="1.6" vector-effect="non-scaling-stroke" />
+            <defs>
+              <linearGradient id="hubSplineGrad" x1="0" y1="270" x2="3150" y2="270" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#dfe2df" stop-opacity="0.16" />
+                <stop offset="10%" stop-color="#ffffff" stop-opacity="0.62" />
+                <stop offset="50%" stop-color="#dfe2df" stop-opacity="0.58" />
+                <stop offset="90%" stop-color="#ffffff" stop-opacity="0.62" />
+                <stop offset="100%" stop-color="#dfe2df" stop-opacity="0.16" />
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <!-- Nós posicionados via JS exatamente sobre a curva, sob cada card -->
+          <div class="hub-nodes" aria-hidden="true"></div>
+
+          <ol class="hub-cards">
+            <!-- CARD 01 -->
+            <li class="hub-slot hub-slot--high" data-card-for="cap-01">
+              <a class="story-card" href="#cap-01" data-chapter="cap-01" aria-label="Abrir Slide 01: A evolução dos Projetos">
+                <div class="story-card-media story-card-media--figure story-card-media--tone-a">
+                  <div class="mini-figure" aria-hidden="true">
+                    <p class="mini-figure__eyebrow">Crescimento</p>
+                    <p class="mini-figure__hero">+51<span>%</span></p>
+                    <span class="mini-figure__rule"></span>
+                    <p class="mini-figure__meta">55 → 83 projetos</p>
+                  </div>
+                  <span class="story-card-num">01</span>
+                  <span class="story-card-viewed" aria-hidden="true">Visto</span>
+                  <span class="story-card-open">Abrir tela</span>
+                </div>
+                <div class="story-card-tray">
+                  <span class="story-card-kicker">55 → 83 Projetos · +51%</span>
+                  <h2 class="story-card-title">A evolução dos Projetos</h2>
+                </div>
+              </a>
+            </li>
+
+            <!-- CARD 02 -->
+            <li class="hub-slot hub-slot--low" data-card-for="cap-02">
+              <a class="story-card" href="#cap-02" data-chapter="cap-02" aria-label="Abrir Slide 02: Desempenho do portfólio e controle da execução">
+                <div class="story-card-media story-card-media--figure story-card-media--tone-b">
+                  <div class="mini-figure" aria-hidden="true">
+                    <p class="mini-figure__eyebrow">Portfólio 2026</p>
+                    <p class="mini-figure__hero mini-figure__hero--compact">49,1<span>%</span></p>
+                    <span class="mini-figure__rule"></span>
+                    <p class="mini-figure__meta">concluídos no ciclo</p>
+                  </div>
+                  <span class="story-card-num">02</span>
+                  <span class="story-card-viewed" aria-hidden="true">Visto</span>
+                  <span class="story-card-open">Abrir tela</span>
+                </div>
+                <div class="story-card-tray">
+                  <span class="story-card-kicker">Portfólio 2026 · 49,1% concluído</span>
+                  <h2 class="story-card-title">Desempenho e controle da execução</h2>
+                </div>
+              </a>
+            </li>
+
+            <!-- CARD 03 -->
+            <li class="hub-slot hub-slot--mid-high" data-card-for="cap-03">
+              <a class="story-card" href="#cap-03" data-chapter="cap-03" aria-label="Abrir Slide 03: 2026: desempenho e capacidade operacional">
+                <div class="story-card-media story-card-media--figure story-card-media--tone-c">
+                  <div class="mini-figure" aria-hidden="true">
+                    <p class="mini-figure__eyebrow">Resolução</p>
+                    <p class="mini-figure__hero mini-figure__hero--compact">97,6<span>%</span></p>
+                    <span class="mini-figure__rule"></span>
+                    <p class="mini-figure__meta">2.721 de 2.789 chamados</p>
+                  </div>
+                  <span class="story-card-num">03</span>
+                  <span class="story-card-viewed" aria-hidden="true">Visto</span>
+                  <span class="story-card-open">Abrir tela</span>
+                </div>
+                <div class="story-card-tray">
+                  <span class="story-card-kicker">Capacidade Operacional</span>
+                  <h2 class="story-card-title">2026: desempenho e chamados de T.I.</h2>
+                </div>
+              </a>
+            </li>
+
+            <!-- CARD 04 -->
+            <li class="hub-slot hub-slot--mid-low" data-card-for="cap-04">
+              <a class="story-card" href="#cap-04" data-chapter="cap-04" aria-label="Abrir Slide 04: Evolução para uma governança corporativa">
+                <div class="story-card-media story-card-media--figure story-card-media--tone-b">
+                  <div class="mini-figure" aria-hidden="true">
+                    <p class="mini-figure__eyebrow">Pilares</p>
+                    <p class="mini-figure__hero mini-figure__hero--word">4</p>
+                    <span class="mini-figure__rule"></span>
+                    <p class="mini-figure__meta">4 pilares de governança</p>
+                  </div>
+                  <span class="story-card-num">04</span>
+                  <span class="story-card-viewed" aria-hidden="true">Visto</span>
+                  <span class="story-card-open">Abrir tela</span>
+                </div>
+                <div class="story-card-tray">
+                  <span class="story-card-kicker">Governança</span>
+                  <h2 class="story-card-title">Evolução para governança corporativa</h2>
+                </div>
+              </a>
+            </li>
+
+            <!-- CARD 05 -->
+            <li class="hub-slot hub-slot--high" data-card-for="cap-05">
+              <a class="story-card" href="#cap-05" data-chapter="cap-05" aria-label="Abrir Slide 05: 2027: expansão do portfólio por área">
+                <div class="story-card-media story-card-media--figure story-card-media--tone-c">
+                  <div class="mini-figure mini-figure--columns" aria-hidden="true">
+                    <div class="mini-figure__bars">
+                      <span style="--h:100%"></span>
+                      <span style="--h:84%"></span>
+                      <span style="--h:64%"></span>
+                      <span style="--h:60%"></span>
+                      <span style="--h:24%"></span>
+                    </div>
+                    <p class="mini-figure__meta">5 áreas · 83 projetos</p>
+                  </div>
+                  <span class="story-card-num">05</span>
+                  <span class="story-card-viewed" aria-hidden="true">Visto</span>
+                  <span class="story-card-open">Abrir tela</span>
+                </div>
+                <div class="story-card-tray">
+                  <span class="story-card-kicker">83 Projetos · 5 Áreas</span>
+                  <h2 class="story-card-title">2027: expansão do portfólio por área</h2>
+                </div>
+              </a>
+            </li>
+
+            <!-- CARD 06 -->
+            <li class="hub-slot hub-slot--low" data-card-for="cap-06">
+              <a class="story-card" href="#cap-06" data-chapter="cap-06" aria-label="Abrir Slide 06: Projetos estratégicos 2027">
+                <div class="story-card-media story-card-media--figure story-card-media--tone-a">
+                  <div class="mini-figure mini-figure--lines" aria-hidden="true">
+                    <p>Orizon</p>
+                    <p>Benner</p>
+                    <p>Negociação</p>
+                    <p>Casos 360º</p>
+                  </div>
+                  <span class="story-card-num">06</span>
+                  <span class="story-card-viewed" aria-hidden="true">Visto</span>
+                  <span class="story-card-open">Abrir tela</span>
+                </div>
+                <div class="story-card-tray">
+                  <span class="story-card-kicker">Orizon · Benner · Negociação · 360º</span>
+                  <h2 class="story-card-title">Projetos estratégicos para 2027</h2>
+                </div>
+              </a>
+            </li>
+
+            <!-- CARD 07 -->
+            <li class="hub-slot hub-slot--mid-high" data-card-for="cap-07">
+              <a class="story-card" href="#cap-07" data-chapter="cap-07" aria-label="Abrir Slide 07: Encerramento">
+                <div class="story-card-media story-card-media--figure story-card-media--tone-a">
+                  <div class="mini-figure" aria-hidden="true">
+                    <p class="mini-figure__eyebrow">Próximo ciclo</p>
+                    <p class="mini-figure__hero mini-figure__hero--outline">2027</p>
+                    <span class="mini-figure__rule"></span>
+                    <p class="mini-figure__meta">o capítulo começa agora</p>
+                  </div>
+                  <span class="story-card-num">07</span>
+                  <span class="story-card-viewed" aria-hidden="true">Visto</span>
+                  <span class="story-card-open">Abrir tela</span>
+                </div>
+                <div class="story-card-tray">
+                  <span class="story-card-kicker">Encerramento</span>
+                  <h2 class="story-card-title">O próximo capítulo começa agora.</h2>
+                </div>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       TELAS DOS 7 SLIDES — RENDERIZADAS EM TELA CHEIA AO CLICAR NO CARD
+       ====================================================================== -->
+  <main class="chapters-stage" aria-label="Visualização em tela cheia dos slides da apresentação">
+
+    <!-- ====================================================================
+         SLIDE 01 — A EVOLUÇÃO DOS PROJETOS
+         ==================================================================== -->
+    <section class="chapter chapter--01 theme--dark-deep" id="cap-01" aria-labelledby="cap-01-title">
+      <div class="ambient-glow ambient-glow--hero" aria-hidden="true"></div>
+      <svg class="spatial-arc spatial-arc--hero" viewBox="0 0 1600 900" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M -80 760 C 380 860, 740 520, 1080 280 C 1300 125, 1490 95, 1680 140" stroke="url(#heroArcGrad)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+        <defs>
+          <linearGradient id="heroArcGrad" x1="0" y1="760" x2="1600" y2="140" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#95af95" stop-opacity="0" />
+            <stop offset="45%" stop-color="#dfe2df" stop-opacity="0.28" />
+            <stop offset="100%" stop-color="#95af95" stop-opacity="0.06" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <header class="chapter-header">
+        <a class="back-timeline-btn" href="#timeline">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="4" width="5" height="5" rx="1" />
+            <rect x="12" y="4" width="5" height="5" rx="1" />
+            <rect x="3" y="11" width="5" height="5" rx="1" />
+            <rect x="12" y="11" width="5" height="5" rx="1" />
+          </svg>
+          <span>Linha do Tempo</span>
+        </a>
+        <p class="chapter-kicker">
+          <span class="chapter-num">01</span>
+          <span class="chapter-total">/ 7</span>
+          <span class="chapter-sep" aria-hidden="true">—</span>
+          <span>A Evolução dos Projetos</span>
+        </p>
+        <div class="chapter-controls" aria-label="Navegação do slide">
+          <span class="arrow-btn arrow-btn--disabled" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </span>
+          <a class="arrow-btn" href="#cap-02" aria-label="Avançar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7.5 4.5L13 10l-5.5 5.5" />
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="chapter-body s1-layout">
+        <div class="s1-left">
+          <div class="hero-top-meta">
+            <span class="editorial-pill">Retrospectiva 2026 &amp; Planejamento Estratégico 2027</span>
+            <span class="editorial-tag editorial-tag--muted">T.I. | Gestão de Projetos</span>
+          </div>
+
+          <div class="s1-title-block">
+            <h2 id="cap-01-title" class="s1-title">
+              A evolução dos Projetos
+            </h2>
+            <p class="s1-subtitle">
+              2026: consolidação do acompanhamento.
+              <span><br>2027: evolução da governança estratégica.</span>
+            </p>
+          </div>
+
+          <div class="s1-paragraphs">
+            <p>2026 foi um período de evolução, com acompanhamento de <strong>55 projetos</strong> e atuação no monitoramento de entregas, prazos, riscos e integração entre áreas.</p>
+            <p>Paralelamente, a área manteve uma atuação operacional relevante no atendimento das demandas de T.I., com <strong>2.789
+              </strong> de chamados registrados e tratados ao longo do ano.</p>
+            <p>Para 2027, o planejamento prevê <strong>83 projetos</strong>, além de iniciativas estratégicas relevantes.</p>
+          </div>
+
+          <div class="s1-cta-row">
+            <a class="advance-link" href="#cap-02">
+              <span class="advance-text">Voltar à Linha do Tempo</span>
+              <span class="advance-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M4 12h15" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Painel comparativo visual 55 -> 83 (+51%) -->
+        <aside class="s1-right" aria-label="Comparativo do portfólio 2026 e 2027">
+          <div class="s1-kpi-grid">
+            <div class="s1-kpi-card">
+              <span class="s1-kpi-label">Portfólio 2026</span>
+              <p class="s1-kpi-value">55</p>
+              <span class="s1-kpi-desc">Projetos acompanhados</span>
+            </div>
+            <div class="s1-kpi-card s1-kpi-card--highlight">
+              <span class="s1-kpi-label">Planejamento 2027</span>
+              <p class="s1-kpi-value">83</p>
+              <span class="s1-kpi-desc">Projetos planejados</span>
+            </div>
+          </div>
+
+          <div class="s1-growth-panel">
+            <div class="s1-growth-bars" aria-label="Gráfico comparativo: 55 projetos em 2026 contra 83 projetos planejados em 2027">
+              <div class="s1-bar-row">
+                <div class="s1-bar-meta">
+                  <span>2026 · Consolidado</span>
+                  <strong>55 projetos</strong>
+                </div>
+                <div class="s1-bar-track">
+                  <div class="s1-bar-fill s1-bar-fill--2026" style="--p: 66.27%"></div>
+                </div>
+              </div>
+              <div class="s1-bar-row">
+                <div class="s1-bar-meta">
+                  <span>2027 · Planejado</span>
+                  <strong>83 projetos</strong>
+                </div>
+                <div class="s1-bar-track">
+                  <div class="s1-bar-fill s1-bar-fill--2027" style="--p: 100%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="s1-growth-foot">
+              <div>
+                <span class="s1-kpi-label">Expansão do Portfólio</span>
+                <p class="s1-growth-caption">Crescimento previsto no volume do portfólio.</p>
+              </div>
+              <p class="s1-growth-pct">+51%</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 02 — DESEMPENHO DO PORTFÓLIO E CONTROLE DA EXECUÇÃO
+         ==================================================================== -->
+    <section class="chapter chapter--02 theme--dark-mid" id="cap-02" aria-labelledby="cap-02-title">
+      <div class="ambient-glow ambient-glow--metrics" aria-hidden="true"></div>
+
+      <header class="chapter-header">
+        <a class="back-timeline-btn" href="#timeline">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="4" width="5" height="5" rx="1" />
+            <rect x="12" y="4" width="5" height="5" rx="1" />
+            <rect x="3" y="11" width="5" height="5" rx="1" />
+            <rect x="12" y="11" width="5" height="5" rx="1" />
+          </svg>
+          <span>Linha do Tempo</span>
+        </a>
+        <p class="chapter-kicker">
+          <span class="chapter-num">02</span>
+          <span class="chapter-total">/ 7</span>
+          <span class="chapter-sep" aria-hidden="true">—</span>
+          <span>Desempenho do Portfólio</span>
+        </p>
+        <div class="chapter-controls" aria-label="Navegação do slide">
+          <a class="arrow-btn" href="#cap-01" aria-label="Voltar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </a>
+          <a class="arrow-btn" href="#cap-03" aria-label="Avançar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7.5 4.5L13 10l-5.5 5.5" />
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="chapter-body s3-layout">
+        <div class="s3-head">
+          <div>
+            <span class="editorial-pill">Portfólio 2026 · 55 Projetos</span>
+            <h2 id="cap-02-title" class="chapter-title chapter-title--compact">
+              Desempenho do portfólio e controle da execução
+            </h2>
+          </div>
+          <p class="s3-subtitle">Em 2026, os 55 projetos acompanhados apresentaram a seguinte distribuição por status:</p>
+        </div>
+
+        <div class="s3-grid">
+          <!-- Gráfico de Rosca SVG (55 projetos distribuídos por status) -->
+          <div class="s3-chart-panel">
+            <div class="s3-donut-stage" aria-label="Gráfico de distribuição dos 55 projetos acompanhados em 2026 por status">
+              <svg class="s3-donut-svg" viewBox="0 0 200 200">
+                <!-- Anéis decorativos (guia interno e externo) -->
+                <circle cx="100" cy="100" r="62" fill="none" stroke="rgba(223,226,223,0.10)" stroke-width="1" stroke-dasharray="2 4" />
+                <circle cx="100" cy="100" r="91" fill="none" stroke="rgba(223,226,223,0.10)" stroke-width="1" />
+                <!-- Trilha base -->
+                <circle cx="100" cy="100" r="76" fill="none" stroke="rgba(223,226,223,0.08)" stroke-width="16" />
+                <g class="s3-donut-segments" transform="rotate(-90 100 100)" stroke-width="16" fill="none">
+                  <!-- Circunferência 477.52 · segmentos com respiro de 3 un. -->
+                  <!-- Concluído: 17 (30,9%) -->
+                  <circle class="s3-seg" cx="100" cy="100" r="76" stroke="#95af95" stroke-dasharray="144.60 477.52" stroke-dashoffset="-1.5" />
+                  <!-- Concluído com atraso: 10 (18,2%) -->
+                  <circle class="s3-seg" cx="100" cy="100" r="76" stroke="#517750" stroke-dasharray="83.82 477.52" stroke-dashoffset="-149.10" />
+                  <!-- Não iniciado: 12 (21,8%) -->
+                  <circle class="s3-seg" cx="100" cy="100" r="76" stroke="#dfe2df" stroke-dasharray="101.18 477.52" stroke-dashoffset="-235.92" />
+                  <!-- Em risco: 8 (14,5%) -->
+                  <circle class="s3-seg" cx="100" cy="100" r="76" stroke="#d4a259" stroke-dasharray="66.46 477.52" stroke-dashoffset="-340.10" />
+                  <!-- Freezing: 7 (12,7%) -->
+                  <circle class="s3-seg" cx="100" cy="100" r="76" stroke="#6d8380" stroke-dasharray="57.78 477.52" stroke-dashoffset="-409.56" />
+                  <!-- Atrasado: 1 (1,8%) -->
+                  <circle class="s3-seg" cx="100" cy="100" r="76" stroke="#c86d5b" stroke-dasharray="5.68 477.52" stroke-dashoffset="-470.34" />
+                </g>
+              </svg>
+              <div class="s3-donut-center">
+                <strong>55</strong>
+                <span>Projetos</span>
+              </div>
+            </div>
+
+            <p class="s3-chart-caption">Distribuição dos 55 projetos acompanhados em 2026 por status.</p>
+          </div>
+
+          <!-- Tabela + Conclusões + Oportunidade -->
+          <div class="s3-data-col">
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Status</th>
+                    <th scope="col" class="num">Projetos</th>
+                    <th scope="col" class="num">Participação</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="swatch" style="--c:#95af95"></span>Concluído</td>
+                    <td class="num">17</td>
+                    <td class="num">30,9%</td>
+                  </tr>
+                  <tr>
+                    <td><span class="swatch" style="--c:#517750"></span>Concluído com atraso</td>
+                    <td class="num">10</td>
+                    <td class="num">18,2%</td>
+                  </tr>
+                  <tr>
+                    <td><span class="swatch" style="--c:#d4a259"></span>Em risco</td>
+                    <td class="num">8</td>
+                    <td class="num">14,5%</td>
+                  </tr>
+                  <tr>
+                    <td><span class="swatch" style="--c:#c86d5b"></span>Atrasado</td>
+                    <td class="num">1</td>
+                    <td class="num">1,8%</td>
+                  </tr>
+                  <tr>
+                    <td><span class="swatch" style="--c:#6d8380"></span>Freezing</td>
+                    <td class="num">7</td>
+                    <td class="num">12,7%</td>
+                  </tr>
+                  <tr>
+                    <td><span class="swatch" style="--c:#dfe2df"></span>Não iniciado</td>
+                    <td class="num">12</td>
+                    <td class="num">21,8%</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th scope="row">Total</th>
+                    <td class="num">55</td>
+                    <td class="num">100%</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <div class="s3-insights">
+              <div class="s3-conclusions">
+                <h3>Principais conclusões</h3>
+                <ul>
+                  <li><strong>49,1%</strong> do portfólio alcançou a conclusão.</li>
+                  <li><strong>16,4%</strong> estava em situação de risco ou atraso.</li>
+                  <li><strong>12,7%</strong> encontrava-se em Freezing.</li>
+                  <li><strong>21,8%</strong> ainda não havia iniciado.</li>
+                </ul>
+              </div>
+              <div class="s3-opportunity">
+                <span class="s3-opp-kicker">Oportunidade identificada</span>
+                <p>Fortalecer o planejamento, a gestão de dependências, a priorização e o acompanhamento preventivo, reduzindo a necessidade de intervenções tardias.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="chapter chapter--03 theme--dark-mid" id="cap-03" aria-labelledby="cap-03-title">
+      <div class="ambient-glow ambient-glow--metrics" aria-hidden="true"></div>
+
+      <header class="chapter-header">
+        <a class="back-timeline-btn" href="#timeline">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="4" width="5" height="5" rx="1" />
+            <rect x="12" y="4" width="5" height="5" rx="1" />
+            <rect x="3" y="11" width="5" height="5" rx="1" />
+            <rect x="12" y="11" width="5" height="5" rx="1" />
+          </svg>
+          <span>Linha do Tempo</span>
+        </a>
+        <p class="chapter-kicker">
+          <span class="chapter-num">03</span>
+          <span class="chapter-total">/ 7</span>
+          <span class="chapter-sep" aria-hidden="true">—</span>
+          <span>Desempenho e Capacidade Operacional</span>
+        </p>
+        <div class="chapter-controls" aria-label="Navegação do slide">
+          <a class="arrow-btn" href="#cap-02" aria-label="Voltar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </a>
+          <a class="arrow-btn" href="#cap-04" aria-label="Avançar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7.5 4.5L13 10l-5.5 5.5" />
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="chapter-body s2-layout">
+        <div class="s2-head">
+          <div>
+            <span class="editorial-pill">Retrospectiva 2026</span>
+            <h2 id="cap-03-title" class="chapter-title chapter-title--compact">
+              2026: desempenho e capacidade operacional
+            </h2>
+          </div>
+          <p class="s2-lead">
+            O ano de 2026 apresentou duas dimensões importantes da atuação da área: acompanhamento do portfólio de projetos e atendimento das demandas operacionais de T.I.
+          </p>
+        </div>
+
+        <div class="s2-grid">
+          <div class="s2-group-card s2-group-card--portfolio">
+            <h3 class="s2-group-title">Indicadores do portfólio de projetos</h3>
+            <div class="s2-stat-pair">
+              <div class="s2-stat-box">
+                <span class="s2-stat-num">55</span>
+                <span class="s2-stat-desc">Projetos acompanhados</span>
+              </div>
+              <div class="s2-stat-box s2-stat-box--accent">
+                <span class="s2-stat-num">27</span>
+                <span class="s2-stat-desc">Projetos concluídos, com e sem atraso</span>
+              </div>
+            </div>
+            <div class="s2-mini-ratio">
+              <div class="s2-mini-ratio-head">
+                <span>Taxa de conclusão no portfólio</span>
+                <strong>49,1% (27 de 55)</strong>
+              </div>
+              <div class="s2-mini-ratio-track">
+                <div class="s2-mini-ratio-fill" style="--p: 49.1%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="s2-group-card s2-group-card--dark s2-group-card--focus">
+            <div class="s2-gauge-block" aria-hidden="true">
+              <div class="s2-gauge-wrap">
+                <svg class="s2-gauge-svg" viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="s2-gauge-grad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#7f9f7e" />
+                      <stop offset="100%" stop-color="#c5d4c4" />
+                    </linearGradient>
+                  </defs>
+                  <circle class="s2-gauge-track" cx="60" cy="60" r="44" fill="none" stroke="rgba(223,226,223,0.16)" stroke-width="16" />
+                  <circle class="s2-gauge-arc" cx="60" cy="60" r="44" fill="none" stroke="url(#s2-gauge-grad)" stroke-width="16" stroke-linecap="butt" stroke-dasharray="269.9 276.46" transform="rotate(-90 60 60)" />
+                </svg>
+              </div>
+            </div>
+
+            <h3 class="s2-group-title">Indicadores operacionais — Chamados de T.I.</h3>
+
+            <div class="s2-tickets-body">
+              <div class="s2-ticket-numbers">
+                <div class="s2-ticket-row">
+                  <span class="s2-ticket-val">2.789</span>
+                  <span class="s2-ticket-label">Chamados abertos em 2026</span>
+                </div>
+                <div class="s2-ticket-row">
+                  <span class="s2-ticket-val s2-ticket-val--sage">2.721</span>
+                  <span class="s2-ticket-label">Chamados resolvidos em 2026</span>
+                </div>
+              </div>
+
+              <div class="s2-gauge-copy">
+                <strong class="s2-gauge-pct">97,6<span>%</span></strong>
+                <span class="s2-gauge-meta-label">Atendidos</span>
+                <p class="s2-ratio-caption">Resolvidos em relação aos abertos no período</p>
+              </div>
+            </div>
+
+            <div class="s2-yoy" aria-label="Comparativo de chamados abertos entre 2025 e 2026">
+              <div class="s2-yoy-head">
+                <span class="s2-yoy-kicker">Comparativo anual</span>
+                <p class="s2-yoy-lead">
+                  Em 2025 foram abertos <strong>3.624</strong> chamados; em 2026, <strong>2.789</strong>.
+                  A redução de <strong>835</strong> solicitações representa cerca de <strong>23%</strong> a menos no volume aberto no ano.
+                </p>
+              </div>
+
+              <div class="s2-yoy-board">
+                <div class="s2-yoy-pair">
+                  <span class="s2-yoy-year">2025</span>
+                  <strong class="s2-yoy-val">3.624</strong>
+                  <span class="s2-yoy-label">Chamados abertos</span>
+                </div>
+
+                <div class="s2-yoy-delta">
+                  <strong>−23%</strong>
+                  <span>−835 chamados</span>
+                </div>
+
+                <div class="s2-yoy-pair">
+                  <span class="s2-yoy-year">2026</span>
+                  <strong class="s2-yoy-val s2-yoy-val--sage">2.789</strong>
+                  <span class="s2-yoy-label">Chamados abertos</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         SLIDE 04 — EVOLUÇÃO PARA UMA GOVERNANÇA CORPORATIVA
+         ==================================================================== -->
+    <section class="chapter chapter--04 theme--dark-deep" id="cap-04" aria-labelledby="cap-04-title">
+      <div class="ambient-glow ambient-glow--projects" aria-hidden="true"></div>
+
+      <header class="chapter-header">
+        <a class="back-timeline-btn" href="#timeline">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="4" width="5" height="5" rx="1" />
+            <rect x="12" y="4" width="5" height="5" rx="1" />
+            <rect x="3" y="11" width="5" height="5" rx="1" />
+            <rect x="12" y="11" width="5" height="5" rx="1" />
+          </svg>
+          <span>Linha do Tempo</span>
+        </a>
+        <p class="chapter-kicker">
+          <span class="chapter-num">04</span>
+          <span class="chapter-total">/ 7</span>
+          <span class="chapter-sep" aria-hidden="true">—</span>
+          <span>Governança Corporativa</span>
+        </p>
+        <div class="chapter-controls" aria-label="Navegação do slide">
+          <a class="arrow-btn" href="#cap-03" aria-label="Voltar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </a>
+          <a class="arrow-btn" href="#cap-05" aria-label="Avançar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7.5 4.5L13 10l-5.5 5.5" />
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="chapter-body s5-layout">
+        <div class="s5-head">
+          <div>
+            <span class="editorial-pill">Proposta de Evolução · 4 Pilares</span>
+            <h2 id="cap-04-title" class="chapter-title chapter-title--compact">
+              Evolução para uma governança corporativa
+            </h2>
+          </div>
+        </div>
+
+        <ol class="s5-pillars-grid">
+          <li class="s5-pillar">
+            <div class="s5-pillar-top">
+              <span class="s5-num">01</span>
+            </div>
+            <h3>Visibilidade corporativa</h3>
+            <p>Consolidação do portfólio e visão integrada das iniciativas.</p>
+          </li>
+
+          <li class="s5-pillar">
+            <div class="s5-pillar-top">
+              <span class="s5-num">02</span>
+            </div>
+            <h3>Priorização estratégica</h3>
+            <p>Direcionamento de recursos conforme valor e objetivos organizacionais.</p>
+          </li>
+
+          <li class="s5-pillar">
+            <div class="s5-pillar-top">
+              <span class="s5-num">03</span>
+            </div>
+            <h3>Padronização metodológica</h3>
+            <p>Processos, etapas, documentos e responsabilidades definidos.</p>
+          </li>
+
+          <li class="s5-pillar">
+            <div class="s5-pillar-top">
+              <span class="s5-num">04</span>
+            </div>
+            <h3>Monitoramento e controle</h3>
+            <p>Indicadores, riscos, prazos, custos e entregas.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 05 — 2027: EXPANSÃO DO PORTFÓLIO POR ÁREA
+         ==================================================================== -->
+    <section class="chapter chapter--05 theme--dark-mid" id="cap-05" aria-labelledby="cap-05-title">
+      <div class="ambient-glow ambient-glow--metrics" aria-hidden="true"></div>
+
+      <header class="chapter-header">
+        <a class="back-timeline-btn" href="#timeline">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="4" width="5" height="5" rx="1" />
+            <rect x="12" y="4" width="5" height="5" rx="1" />
+            <rect x="3" y="11" width="5" height="5" rx="1" />
+            <rect x="12" y="11" width="5" height="5" rx="1" />
+          </svg>
+          <span>Linha do Tempo</span>
+        </a>
+        <p class="chapter-kicker">
+          <span class="chapter-num">05</span>
+          <span class="chapter-total">/ 7</span>
+          <span class="chapter-sep" aria-hidden="true">—</span>
+          <span>Expansão do Portfólio 2027</span>
+        </p>
+        <div class="chapter-controls" aria-label="Navegação do slide">
+          <a class="arrow-btn" href="#cap-04" aria-label="Voltar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </a>
+          <a class="arrow-btn" href="#cap-06" aria-label="Avançar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7.5 4.5L13 10l-5.5 5.5" />
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="chapter-body s6-layout">
+        <div class="s6-head">
+          <div>
+            <span class="editorial-pill">Planejamento 2027 · 83 Projetos</span>
+            <h2 id="cap-05-title" class="chapter-title chapter-title--compact">
+              2027: expansão do portfólio por área
+            </h2>
+          </div>
+          <p class="s2-lead">
+            Para 2027, estão planejados <strong>83 projetos</strong>, distribuídos entre cinco áreas da organização.
+          </p>
+        </div>
+
+        <div class="s6-grid">
+          <!-- Gráfico de Barras Horizontais -->
+          <div class="s6-chart-card">
+            <div class="s6-chart-header">
+              <div>
+                <h3>Distribuição do portfólio</h3>
+                <p>83 projetos planejados para 2027, distribuídos por área.</p>
+              </div>
+            </div>
+
+            <div class="s6-bars" aria-label="Gráfico de barras dos 83 projetos por área em 2027">
+              <div class="s6-bar-item">
+                <div class="s6-bar-label">Operações e Negócios</div>
+                <div class="s6-bar-track">
+                  <div class="s6-bar-fill" style="--w: 100%"><span>25</span></div>
+                </div>
+                <span class="s6-bar-pct">30,12%</span>
+              </div>
+
+              <div class="s6-bar-item">
+                <div class="s6-bar-label">Financeiro</div>
+                <div class="s6-bar-track">
+                  <div class="s6-bar-fill s6-bar-fill--2" style="--w: 84%"><span>21</span></div>
+                </div>
+                <span class="s6-bar-pct">25,30%</span>
+              </div>
+
+              <div class="s6-bar-item">
+                <div class="s6-bar-label">Regulação</div>
+                <div class="s6-bar-track">
+                  <div class="s6-bar-fill s6-bar-fill--3" style="--w: 64%"><span>16</span></div>
+                </div>
+                <span class="s6-bar-pct">19,28%</span>
+              </div>
+
+              <div class="s6-bar-item">
+                <div class="s6-bar-label">T.I.</div>
+                <div class="s6-bar-track">
+                  <div class="s6-bar-fill s6-bar-fill--4" style="--w: 60%"><span>15</span></div>
+                </div>
+                <span class="s6-bar-pct">18,07%</span>
+              </div>
+
+              <div class="s6-bar-item">
+                <div class="s6-bar-label">Assessoria Médica</div>
+                <div class="s6-bar-track">
+                  <div class="s6-bar-fill s6-bar-fill--5" style="--w: 24%"><span>6</span></div>
+                </div>
+                <span class="s6-bar-pct">7,23%</span>
+              </div>
+
+              <div class="s6-axis-row">
+                <span></span>
+                <span class="s6-total-pill">Total: 83</span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 06 — PROJETOS ESTRATÉGICOS 2027
+         ==================================================================== -->
+    <section class="chapter chapter--06 theme--dark-mid" id="cap-06" aria-labelledby="cap-06-title">
+      <div class="ambient-glow ambient-glow--metrics" aria-hidden="true"></div>
+
+      <header class="chapter-header">
+        <a class="back-timeline-btn" href="#timeline">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="4" width="5" height="5" rx="1" />
+            <rect x="12" y="4" width="5" height="5" rx="1" />
+            <rect x="3" y="11" width="5" height="5" rx="1" />
+            <rect x="12" y="11" width="5" height="5" rx="1" />
+          </svg>
+          <span>Linha do Tempo</span>
+        </a>
+        <p class="chapter-kicker">
+          <span class="chapter-num">06</span>
+          <span class="chapter-total">/ 7</span>
+          <span class="chapter-sep" aria-hidden="true">—</span>
+          <span>Projetos Estratégicos 2027</span>
+        </p>
+        <div class="chapter-controls" aria-label="Navegação do slide">
+          <a class="arrow-btn" href="#cap-05" aria-label="Voltar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </a>
+          <a class="arrow-btn" href="#cap-07" aria-label="Avançar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7.5 4.5L13 10l-5.5 5.5" />
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="chapter-body s7-layout">
+        <div class="s7-head">
+          <span class="editorial-pill">Direcionamento Estratégico · 2027</span>
+          <h2 id="cap-06-title" class="chapter-title chapter-title--compact">
+            Projetos estratégicos em desenvolvimento e direcionamento para 2027
+          </h2>
+        </div>
+
+        <ol class="s7-projects-grid">
+          <li class="s7-project-card s7-project-card--open" data-modal="modal-orizon" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="modal-orizon">
+            <div class="s5-pillar-top">
+              <span class="s5-num">01</span>
+            </div>
+            <h3>Orizon</h3>
+            <p>Iniciativa estratégica em destaque no portfólio.</p>
+            <span class="s7-project-cta">Ver detalhes</span>
+          </li>
+
+          <li class="s7-project-card">
+            <div class="s5-pillar-top">
+              <span class="s5-num">02</span>
+            </div>
+            <h3>Benner</h3>
+            <p>Iniciativa estratégica em destaque no portfólio.</p>
+          </li>
+
+          <li class="s7-project-card">
+            <div class="s5-pillar-top">
+              <span class="s5-num">03</span>
+            </div>
+            <h3>Negociação</h3>
+            <p>Iniciativa estratégica em destaque no portfólio.</p>
+          </li>
+
+          <li class="s7-project-card s7-project-card--open" data-modal="modal-casos-360" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="modal-casos-360">
+            <div class="s5-pillar-top">
+              <span class="s5-num">04</span>
+            </div>
+            <h3>Gestão de Casos — Visão 360º</h3>
+            <p>Iniciativa estratégica em destaque no portfólio.</p>
+            <span class="s7-project-cta">Ver detalhes</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SLIDE 07 — ENCERRAMENTO
+         ==================================================================== -->
+    <section class="chapter chapter--07 theme--dark-deep" id="cap-07" aria-labelledby="cap-07-title">
+      <div class="closing-lightfall" id="closing-lightfall" aria-hidden="true"></div>
+      <div class="closing-veil" aria-hidden="true"></div>
+      <div class="ambient-glow ambient-glow--closing" aria-hidden="true"></div>
+      <div class="closing-architecture" aria-hidden="true">
+        <span class="closing-watermark">2027</span>
+      </div>
+
+      <header class="chapter-header">
+        <a class="back-timeline-btn" href="#timeline">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="4" width="5" height="5" rx="1" />
+            <rect x="12" y="4" width="5" height="5" rx="1" />
+            <rect x="3" y="11" width="5" height="5" rx="1" />
+            <rect x="12" y="11" width="5" height="5" rx="1" />
+          </svg>
+          <span>Linha do Tempo</span>
+        </a>
+        <p class="chapter-kicker">
+          <span class="chapter-num">07</span>
+          <span class="chapter-total">/ 7</span>
+          <span class="chapter-sep" aria-hidden="true">—</span>
+          <span>Encerramento</span>
+        </p>
+        <div class="chapter-controls" aria-label="Navegação do slide">
+          <a class="arrow-btn" href="#cap-06" aria-label="Voltar slide">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </a>
+          <a class="arrow-btn" href="#timeline" aria-label="Voltar para a Linha do Tempo">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 10a5 5 0 1 1 1.4 3.5" />
+              <path d="M5 6.5V10h3.5" />
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="chapter-body closing-layout">
+        <div class="closing-core">
+          <span class="editorial-pill editorial-pill--finale">Fim de ciclo · Início de 2027</span>
+          <p class="closing-year" aria-hidden="true">2027</p>
+          <h2 id="cap-07-title" class="closing-title">
+            <span class="closing-title-line">O próximo capítulo</span>
+            <span class="closing-title-line closing-title-line--accent">começa agora.</span>
+          </h2>
+          <span class="closing-rule" aria-hidden="true"></span>
+          <p class="closing-message">
+            Obrigado a todos que fizeram parte desta jornada. Que o próximo ano seja marcado por novas possibilidades, grandes conquistas e ainda mais evolução.
+          </p>
+          <p class="closing-thanks">Com gratidão — T.I. | Gestão de Projetos</p>
+        </div>
+
+        <footer class="closing-signature">
+          <div class="closing-identity">
+            <img class="brand-logo brand-logo--closing" src="imgs/logo-claro.png" alt="S.P.A. Saúde" width="140" height="54">
+            <div class="closing-identity-copy">
+              <span class="identity-sub">T.I. · Gestão de Projetos</span>
+              <strong class="identity-title">Retrospectiva Anual · 2026</strong>
+            </div>
+          </div>
+
+          <a class="restart-link" href="#timeline">
+            <span>Voltar à Linha do Tempo</span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modais mock — projetos estratégicos do slide 06 -->
+  <div class="project-modal" id="modal-orizon" hidden>
+    <div class="project-modal__backdrop" data-modal-close tabindex="-1"></div>
+    <div class="project-modal__panel project-modal__panel--orizon" role="dialog" aria-modal="true" aria-labelledby="modal-orizon-title" tabindex="-1">
+      <button type="button" class="project-modal__close" data-modal-close aria-label="Fechar">
+        <span aria-hidden="true">×</span>
+      </button>
+      <p class="project-modal__kicker">Projeto estratégico · 01</p>
+      <h3 id="modal-orizon-title" class="project-modal__title">Orizon</h3>
+      <p class="project-modal__lead">Participação relativa entre Orizon e Portal SPA no faturamento e no volume de arquivos.</p>
+
+      <div class="orizon-stats" aria-label="Comparativo Orizon e Portal SPA">
+        <table class="orizon-table">
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col">% Faturamento</th>
+              <th scope="col">% Arquivos</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Orizon</th>
+              <td>
+                <strong>84,69%</strong>
+                <span class="orizon-bar" style="--p: 84.69%"></span>
+              </td>
+              <td>
+                <strong>61,36%</strong>
+                <span class="orizon-bar" style="--p: 61.36%"></span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Portal SPA</th>
+              <td>
+                <strong>15,31%</strong>
+                <span class="orizon-bar orizon-bar--soft" style="--p: 15.31%"></span>
+              </td>
+              <td>
+                <strong>38,64%</strong>
+                <span class="orizon-bar orizon-bar--soft" style="--p: 38.64%"></span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-modal" id="modal-casos-360" hidden>
+    <div class="project-modal__backdrop" data-modal-close tabindex="-1"></div>
+    <div class="project-modal__panel project-modal__panel--gallery" role="dialog" aria-modal="true" aria-labelledby="modal-casos-360-title" tabindex="-1">
+      <button type="button" class="project-modal__close" data-modal-close aria-label="Fechar">
+        <span aria-hidden="true">×</span>
+      </button>
+      <p class="project-modal__kicker">Projeto estratégico · 04</p>
+      <h3 id="modal-casos-360-title" class="project-modal__title">Gestão de Casos — Visão 360º</h3>
+      <p class="project-modal__lead">Painel operacional com visão integrada dos casos, canais e jornadas da S.P.A.</p>
+
+      <div class="modal-carousel" data-carousel>
+        <div class="modal-carousel__viewport">
+          <div class="modal-carousel__track">
+            <figure class="modal-carousel__slide is-active">
+              <button type="button" class="modal-carousel__zoom" data-carousel-expand aria-label="Expandir Visão Geral">
+                <img src="imgs/Visao%20360%201.png" alt="Visão 360 da S.P.A. — Visão Geral com indicadores e setores lado a lado" width="1600" height="900">
+              </button>
+              <figcaption>Visão Geral</figcaption>
+            </figure>
+            <figure class="modal-carousel__slide">
+              <button type="button" class="modal-carousel__zoom" data-carousel-expand aria-label="Expandir Outbound">
+                <img src="imgs/Visao%20360%202%201.png" alt="Visão 360 da S.P.A. — Outbound com templates de WhatsApp enviados" width="1600" height="900">
+              </button>
+              <figcaption>Outbound</figcaption>
+            </figure>
+            <figure class="modal-carousel__slide">
+              <button type="button" class="modal-carousel__zoom" data-carousel-expand aria-label="Expandir Boas-vindas">
+                <img src="imgs/Visao%20360%203%201.png" alt="Visão 360 da S.P.A. — Boas-vindas com envios e acompanhamento" width="1600" height="900">
+              </button>
+              <figcaption>Boas-vindas</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="modal-carousel__controls">
+          <button type="button" class="modal-carousel__btn" data-carousel-prev aria-label="Print anterior">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12.5 4.5L7 10l5.5 5.5" />
+            </svg>
+          </button>
+          <div class="modal-carousel__dots" role="tablist" aria-label="Prints da Visão 360">
+            <button type="button" class="modal-carousel__dot is-active" data-carousel-dot="0" aria-label="Visão Geral" aria-selected="true"></button>
+            <button type="button" class="modal-carousel__dot" data-carousel-dot="1" aria-label="Outbound" aria-selected="false"></button>
+            <button type="button" class="modal-carousel__dot" data-carousel-dot="2" aria-label="Boas-vindas" aria-selected="false"></button>
+          </div>
+          <button type="button" class="modal-carousel__btn" data-carousel-next aria-label="Próximo print">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M7.5 4.5L13 10l-5.5 5.5" />
+            </svg>
+          </button>
+          <button type="button" class="modal-carousel__btn modal-carousel__btn--expand" data-carousel-expand aria-label="Expandir print">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M3.5 7.5V3.5H7.5" />
+              <path d="M16.5 7.5V3.5H12.5" />
+              <path d="M3.5 12.5V16.5H7.5" />
+              <path d="M16.5 12.5V16.5H12.5" />
+            </svg>
+            <span>Expandir</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="print-lightbox" id="print-lightbox" hidden>
+    <div class="print-lightbox__backdrop" data-lightbox-close tabindex="-1"></div>
+    <div class="print-lightbox__stage" role="dialog" aria-modal="true" aria-label="Print ampliado da Visão 360">
+      <button type="button" class="print-lightbox__close" data-lightbox-close aria-label="Fechar ampliação">
+        <span aria-hidden="true">×</span>
+      </button>
+      <button type="button" class="print-lightbox__nav print-lightbox__nav--prev" data-lightbox-prev aria-label="Print anterior">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12.5 4.5L7 10l5.5 5.5" />
+        </svg>
+      </button>
+      <img class="print-lightbox__img" alt="">
+      <button type="button" class="print-lightbox__nav print-lightbox__nav--next" data-lightbox-next aria-label="Próximo print">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M7.5 4.5L13 10l-5.5 5.5" />
+        </svg>
+      </button>
+      <p class="print-lightbox__caption"></p>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       BARRA ESPACIAL FLUTUANTE INFERIOR (7 TELAS)
+       ====================================================================== -->
+  <div class="dock-shell">
+    <nav class="deck-dock" aria-label="Navegação entre linha do tempo e slides">
+      <div class="dock-status" aria-hidden="true">
+        <span class="dock-status-label dock-status--hub">Linha do Tempo</span>
+        <span class="dock-status-label dock-status--01">01 <em>/ 7</em></span>
+        <span class="dock-status-label dock-status--02">02 <em>/ 7</em></span>
+        <span class="dock-status-label dock-status--03">03 <em>/ 7</em></span>
+        <span class="dock-status-label dock-status--04">04 <em>/ 7</em></span>
+        <span class="dock-status-label dock-status--05">05 <em>/ 7</em></span>
+        <span class="dock-status-label dock-status--06">06 <em>/ 7</em></span>
+        <span class="dock-status-label dock-status--07">07 <em>/ 7</em></span>
+      </div>
+
+      <ol class="dock-links">
+        <li><a class="dock-link dock-link--01" href="#cap-01" data-label="Evolução">01</a></li>
+        <li class="dock-dots" aria-hidden="true"></li>
+        <li><a class="dock-link dock-link--02" href="#cap-02" data-label="Portfólio 2026">02</a></li>
+        <li class="dock-dots" aria-hidden="true"></li>
+        <li><a class="dock-link dock-link--03" href="#cap-03" data-label="Operação 2026">03</a></li>
+        <li class="dock-dots" aria-hidden="true"></li>
+        <li><a class="dock-link dock-link--04" href="#cap-04" data-label="Governança">04</a></li>
+        <li class="dock-dots" aria-hidden="true"></li>
+        <li><a class="dock-link dock-link--05" href="#cap-05" data-label="Portfólio 2027">05</a></li>
+        <li class="dock-dots" aria-hidden="true"></li>
+        <li><a class="dock-link dock-link--06" href="#cap-06" data-label="Estratégicos">06</a></li>
+        <li class="dock-dots" aria-hidden="true"></li>
+        <li><a class="dock-link dock-link--07" href="#cap-07" data-label="Encerramento">07</a></li>
+      </ol>
+
+      <a class="dock-overview-btn" href="#timeline" aria-label="Voltar para a visão da Linha do Tempo" data-label="Linha do Tempo">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="3" y="3" width="3.5" height="3.5" rx="0.8" />
+          <rect x="8.25" y="3" width="3.5" height="3.5" rx="0.8" />
+          <rect x="13.5" y="3" width="3.5" height="3.5" rx="0.8" />
+          <rect x="3" y="8.25" width="3.5" height="3.5" rx="0.8" />
+          <rect x="8.25" y="8.25" width="3.5" height="3.5" rx="0.8" />
+          <rect x="13.5" y="8.25" width="3.5" height="3.5" rx="0.8" />
+          <rect x="3" y="13.5" width="3.5" height="3.5" rx="0.8" />
+          <rect x="8.25" y="13.5" width="3.5" height="3.5" rx="0.8" />
+          <rect x="13.5" y="13.5" width="3.5" height="3.5" rx="0.8" />
+        </svg>
+      </a>
+    </nav>
+
+    <div class="dock-rail-wrap" aria-hidden="true">
+      <span class="dock-rail-dot"></span>
+      <div class="dock-progress">
+        <div class="dock-progress-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const hub = document.getElementById('timeline');
+      const track = document.querySelector('.timeline-track');
+      const canvas = document.querySelector('.timeline-canvas');
+      const splinePath = document.querySelector('.hub-spline path');
+      const nodesLayer = document.querySelector('.hub-nodes');
+      const storyCards = Array.from(document.querySelectorAll('.story-card[data-chapter]'));
+      const hubSlots = Array.from(document.querySelectorAll('.hub-slot'));
+      let lastViewedChapter = null;
+      let pathSamples = null;
+
+      function cardAnchorY(slot, cardRect, canvasRect) {
+        const slotRect = slot.getBoundingClientRect();
+        const isHigh =
+          slot.classList.contains('hub-slot--high') ||
+          slot.classList.contains('hub-slot--mid-high');
+        const localCardTop = cardRect.top - canvasRect.top;
+        const localCardBottom = cardRect.bottom - canvasRect.top;
+        const localSlotTop = slotRect.top - canvasRect.top;
+        const localSlotBottom = slotRect.bottom - canvasRect.top;
+        // Nó fica no vão livre da coluna (abaixo das cards altas / acima das baixas)
+        if (isHigh) {
+          return (localCardBottom + localSlotBottom) / 2;
+        }
+        return (localSlotTop + localCardTop) / 2;
+      }
+
+      function buildSplineThroughCards() {
+        if (!canvas || !splinePath || !hubSlots.length) return [];
+
+        const svg = splinePath.ownerSVGElement;
+        const vb = svg.viewBox.baseVal;
+        const canvasRect = canvas.getBoundingClientRect();
+        if (canvasRect.width < 1 || canvasRect.height < 1) return [];
+
+        const points = hubSlots.map((slot) => {
+          const card = slot.querySelector('.story-card');
+          const cardRect = (card || slot).getBoundingClientRect();
+          const xPx = cardRect.left + cardRect.width / 2 - canvasRect.left;
+          const yPx = cardAnchorY(slot, cardRect, canvasRect);
+          return {
+            x: vb.x + (xPx / canvasRect.width) * vb.width,
+            y: vb.y + (yPx / canvasRect.height) * vb.height,
+            leftPct: (xPx / canvasRect.width) * 100,
+            topPct: (yPx / canvasRect.height) * 100
+          };
+        });
+
+        if (points.length < 2) return points;
+
+        const first = points[0];
+        const last = points[points.length - 1];
+        const span = points[1].x - first.x;
+        const extended = [
+          { x: first.x - span, y: first.y },
+          ...points,
+          { x: last.x + span, y: last.y }
+        ];
+
+        // Catmull-Rom → cúbicas, passando exatamente pelos nós das cards
+        let d = `M ${first.x.toFixed(1)} ${first.y.toFixed(1)}`;
+        for (let i = 1; i < extended.length - 2; i += 1) {
+          const p0 = extended[i - 1];
+          const p1 = extended[i];
+          const p2 = extended[i + 1];
+          const p3 = extended[i + 2];
+          const c1x = p1.x + (p2.x - p0.x) / 8;
+          const c1y = p1.y + (p2.y - p0.y) / 8;
+          const c2x = p2.x - (p3.x - p1.x) / 8;
+          const c2y = p2.y - (p3.y - p1.y) / 8;
+          d += ` C ${c1x.toFixed(1)} ${c1y.toFixed(1)}, ${c2x.toFixed(1)} ${c2y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+        }
+
+        splinePath.setAttribute('d', d);
+        pathSamples = null;
+        return points;
+      }
+
+      function placeHubNodes() {
+        if (!canvas || !splinePath || !nodesLayer || !hubSlots.length) return;
+
+        const anchors = buildSplineThroughCards();
+        if (!anchors.length) return;
+
+        nodesLayer.replaceChildren();
+        anchors.forEach((point) => {
+          const node = document.createElement('span');
+          node.className = 'hub-node';
+          node.style.left = `${point.leftPct}%`;
+          node.style.top = `${point.topPct}%`;
+          nodesLayer.appendChild(node);
+        });
+      }
+
+      function syncNextCard() {
+        storyCards.forEach((card) => card.classList.remove('is-next'));
+        const nextCard = storyCards.find((card) => !card.classList.contains('is-viewed'));
+        if (nextCard) nextCard.classList.add('is-next');
+      }
+
+      /* Contagem dos números — só depois da intro (cover-done) */
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const heroNodes = Array.from(document.querySelectorAll('.mini-figure__hero'));
+      let countsArmed = false;
+      let countObserver = null;
+
+      function parseCountableHero(el) {
+        if (
+          el.classList.contains('mini-figure__hero--word') ||
+          el.classList.contains('mini-figure__hero--outline')
+        ) return null;
+
+        const suffixEls = Array.from(el.querySelectorAll(':scope > span'));
+        const suffixHtml = suffixEls.map((node) => node.outerHTML).join('');
+        suffixEls.forEach((node) => node.remove());
+        const raw = el.textContent.trim();
+        suffixEls.forEach((node) => el.appendChild(node));
+
+        const match = raw.match(/^([+\-]?)(\d+)(?:([.,])(\d+))?$/);
+        if (!match) return null;
+
+        const prefix = match[1] || '';
+        const intPart = match[2];
+        const decimalSep = match[3] || null;
+        const fracPart = match[4] || '';
+        const decimals = fracPart.length;
+        const target = Number(`${intPart}.${fracPart || '0'}`);
+        if (!Number.isFinite(target)) return null;
+
+        return {
+          el,
+          prefix,
+          target,
+          decimals,
+          decimalSep,
+          pad: !decimalSep && intPart.length > 1 && intPart.startsWith('0') ? intPart.length : 0,
+          suffixHtml,
+          duration: target >= 1000 ? 1600 : 1400
+        };
+      }
+
+      function formatCountValue(state, value) {
+        let core;
+        if (state.decimals > 0) {
+          const fixed = value.toFixed(state.decimals);
+          const [intPart, fracPart = ''] = fixed.split('.');
+          core = state.decimalSep === ',' ? `${intPart},${fracPart}` : `${intPart}.${fracPart}`;
+        } else {
+          const rounded = Math.round(value);
+          core = state.pad > 0
+            ? String(rounded).padStart(state.pad, '0')
+            : String(rounded);
+        }
+        return `${state.prefix}${core}${state.suffixHtml}`;
+      }
+
+      function easeOutCubic(t) {
+        return 1 - Math.pow(1 - t, 3);
+      }
+
+      function animateHeroCount(state) {
+        if (!countsArmed || state.el.dataset.countPlayed === '1') return;
+        state.el.dataset.countPlayed = '1';
+
+        if (reduceMotion) {
+          state.el.innerHTML = formatCountValue(state, state.target);
+          return;
+        }
+
+        const start = performance.now();
+        state.el.innerHTML = formatCountValue(state, 0);
+
+        const tick = (now) => {
+          const progress = Math.min(1, (now - start) / state.duration);
+          const value = state.target * easeOutCubic(progress);
+          state.el.innerHTML = formatCountValue(state, value);
+          if (progress < 1) requestAnimationFrame(tick);
+          else state.el.innerHTML = formatCountValue(state, state.target);
+        };
+
+        requestAnimationFrame(tick);
+      }
+
+      function animateColumnBars(card) {
+        const bars = card.querySelectorAll('.mini-figure__bars > span[style]');
+        if (!bars.length || card.dataset.columnsPlayed === '1') return;
+        card.dataset.columnsPlayed = '1';
+        if (reduceMotion) return;
+
+        bars.forEach((bar, index) => {
+          bar.style.transformOrigin = 'bottom center';
+          bar.style.transform = 'scaleY(0)';
+          bar.style.transition = `transform 900ms cubic-bezier(0.22, 1, 0.36, 1) ${index * 70}ms`;
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              bar.style.transform = 'scaleY(1)';
+            });
+          });
+        });
+      }
+
+      function playCardCounts(card) {
+        if (!countsArmed || card.dataset.countUnlocked === '1') return;
+        card.dataset.countUnlocked = '1';
+        const heroes = countableHeroes.filter((state) => card.contains(state.el));
+        heroes.forEach(animateHeroCount);
+        animateColumnBars(card);
+        countObserver?.unobserve(card);
+      }
+
+      const countableHeroes = heroNodes
+        .map(parseCountableHero)
+        .filter(Boolean);
+
+      // Mantém zerado até a intro terminar
+      countableHeroes.forEach((state) => {
+        state.el.innerHTML = formatCountValue(state, 0);
+      });
+
+      function armCardCounts() {
+        if (countsArmed) return;
+        countsArmed = true;
+
+        countObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            playCardCounts(entry.target);
+          });
+        }, {
+          root: track,
+          rootMargin: '0px -8% 0px -8%',
+          threshold: 0.35
+        });
+
+        storyCards.forEach((card) => countObserver.observe(card));
+
+        // Cards já na tela no momento em que a intro acaba
+        window.setTimeout(() => {
+          storyCards.forEach((card) => {
+            const rect = card.getBoundingClientRect();
+            const viewW = window.innerWidth || document.documentElement.clientWidth;
+            if (rect.width > 0 && rect.right > 80 && rect.left < viewW - 80) {
+              playCardCounts(card);
+            }
+          });
+        }, 120);
+      }
+
+      window.addEventListener('presentation:ready', armCardCounts);
+      if (document.body.classList.contains('cover-done')) {
+        armCardCounts();
+      }
+
+      function markViewed(chapterId) {
+        if (!chapterId || !chapterId.startsWith('cap-')) return;
+        lastViewedChapter = chapterId;
+        const card = document.querySelector(`.story-card[data-chapter="${chapterId}"]`);
+        if (card) card.classList.add('is-viewed');
+        syncNextCard();
+      }
+
+      function focusCardOnTimeline(chapterId) {
+        if (!track || !chapterId) return;
+        const slot = document.querySelector(`.hub-slot[data-card-for="${chapterId}"]`);
+        if (!slot) return;
+        const targetLeft = slot.offsetLeft - (track.clientWidth - slot.offsetWidth) / 2;
+        const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+        track.scrollTo({
+          left: Math.max(0, Math.min(maxScroll, targetLeft)),
+          behavior: 'smooth'
+        });
+      }
+
+      const chapterIds = storyCards
+        .map((card) => card.dataset.chapter)
+        .filter(Boolean);
+
+      function returnToTimelineFrom(chapterId) {
+        markViewed(chapterId);
+        window.location.hash = '#timeline';
+        requestAnimationFrame(() => focusCardOnTimeline(chapterId));
+      }
+
+      function goToChapter(chapterId) {
+        if (!chapterId) return;
+        window.location.hash = `#${chapterId}`;
+      }
+
+      function adjacentChapter(chapterId, delta) {
+        const index = chapterIds.indexOf(chapterId);
+        if (index < 0) return null;
+        return chapterIds[index + delta] || null;
+      }
+
+      function syncFromHash() {
+        const id = window.location.hash.replace('#', '');
+        window.dispatchEvent(new CustomEvent('presentation:hashchange', { detail: { id } }));
+        if (id.startsWith('cap-')) {
+          markViewed(id);
+        } else if (lastViewedChapter) {
+          requestAnimationFrame(() => focusCardOnTimeline(lastViewedChapter));
+        }
+        syncNextCard();
+      }
+
+      window.addEventListener('hashchange', syncFromHash);
+      syncNextCard();
+      syncFromHash();
+
+      const scheduleNodes = () => {
+        pathSamples = null;
+        requestAnimationFrame(() => requestAnimationFrame(placeHubNodes));
+      };
+      scheduleNodes();
+      window.addEventListener('resize', scheduleNodes, { passive: true });
+      window.addEventListener('presentation:ready', scheduleNodes);
+      if (document.fonts?.ready) {
+        document.fonts.ready.then(scheduleNodes).catch(() => { });
+      }
+
+      document.querySelectorAll('.chapter .back-timeline-btn[href="#timeline"]').forEach((btn) => {
+        btn.addEventListener('click', (event) => {
+          const chapter = btn.closest('.chapter');
+          if (!chapter) return;
+          event.preventDefault();
+          returnToTimelineFrom(chapter.id);
+        });
+      });
+
+      document.querySelectorAll('.chapter .arrow-btn[href], .chapter .advance-link[href]').forEach((btn) => {
+        btn.addEventListener('click', (event) => {
+          const chapter = btn.closest('.chapter');
+          const href = btn.getAttribute('href') || '';
+          if (!chapter || !href.startsWith('#cap-')) return;
+          event.preventDefault();
+          markViewed(chapter.id);
+          goToChapter(href.slice(1));
+        });
+      });
+
+      function openNextChapterFromTimeline() {
+        const nextId = lastViewedChapter
+          ? (adjacentChapter(lastViewedChapter, 1) || chapterIds[0])
+          : chapterIds[0];
+        if (nextId) goToChapter(nextId);
+      }
+
+      window.addEventListener('keydown', (event) => {
+        if (document.body.classList.contains('modal-open')) return;
+        const tag = event.target?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || event.target?.isContentEditable) return;
+
+        const activeId = window.location.hash.replace('#', '');
+        if (activeId.startsWith('cap-')) {
+          if (event.key === 'Escape' || event.key === 'Enter') {
+            event.preventDefault();
+            returnToTimelineFrom(activeId);
+            return;
+          }
+          if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+            event.preventDefault();
+            const nextId = adjacentChapter(activeId, event.key === 'ArrowRight' ? 1 : -1);
+            if (nextId) {
+              markViewed(activeId);
+              goToChapter(nextId);
+            } else if (event.key === 'ArrowLeft') {
+              returnToTimelineFrom(activeId);
+            }
+          }
+          return;
+        }
+
+        if (event.key === 'Enter' && document.body.classList.contains('cover-done')) {
+          event.preventDefault();
+          openNextChapterFromTimeline();
+          return;
+        }
+
+        if (track && (event.key === 'ArrowLeft' || event.key === 'ArrowRight')) {
+          event.preventDefault();
+          track.scrollLeft += event.key === 'ArrowRight' ? 340 : -340;
+        }
+      });
+
+      if (hub && track) {
+        hub.addEventListener('wheel', (event) => {
+          const activeId = window.location.hash.replace('#', '');
+          if (activeId.startsWith('cap-')) return;
+          const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+          if (delta !== 0) {
+            event.preventDefault();
+            track.scrollLeft += delta;
+          }
+        }, { passive: false });
+      }
+    })();
+  </script>
+  <script src="fundo/DotGrid.js"></script>
+  <script src="backgroudcard/Lightfall.js"></script>
+  <script>
+    (() => {
+      const cover = document.getElementById('cover');
+      const enterBtn = document.getElementById('cover-enter');
+      const fullscreenBtn = document.getElementById('cover-fullscreen');
+      const hub = document.getElementById('timeline');
+      let entered = false;
+
+      function isFullscreen() {
+        return Boolean(
+          document.fullscreenElement ||
+          document.webkitFullscreenElement ||
+          document.msFullscreenElement
+        );
+      }
+
+      function syncFullscreenButton() {
+        if (!fullscreenBtn) return;
+        const active = isFullscreen();
+        fullscreenBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        const label = fullscreenBtn.querySelector('.cover-fullscreen__label');
+        if (label) label.textContent = active ? 'Sair da tela cheia' : 'Tela cheia';
+        fullscreenBtn.setAttribute('aria-label', active ? 'Sair da tela cheia' : 'Entrar em tela cheia');
+      }
+
+      async function toggleFullscreen() {
+        try {
+          if (isFullscreen()) {
+            if (document.exitFullscreen) await document.exitFullscreen();
+            else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+            else if (document.msExitFullscreen) document.msExitFullscreen();
+          } else {
+            const root = document.documentElement;
+            if (root.requestFullscreen) await root.requestFullscreen();
+            else if (root.webkitRequestFullscreen) root.webkitRequestFullscreen();
+            else if (root.msRequestFullscreen) root.msRequestFullscreen();
+          }
+        } catch (error) {
+          console.warn('[fullscreen]', error);
+        } finally {
+          syncFullscreenButton();
+        }
+      }
+
+      fullscreenBtn?.addEventListener('click', (event) => {
+        event.preventDefault();
+        toggleFullscreen();
+      });
+      document.addEventListener('fullscreenchange', syncFullscreenButton);
+      document.addEventListener('webkitfullscreenchange', syncFullscreenButton);
+      syncFullscreenButton();
+      let dotgridMounted = false;
+      let lightfallMounted = false;
+      let closingLightfallMounted = false;
+
+      function mountTimelineDotGrid() {
+        if (dotgridMounted) return;
+        const root = document.getElementById('timeline-dotgrid');
+        if (!root || typeof window.mountDotGrid !== 'function') return;
+        window.mountDotGrid(root, {
+          baseColor: '#729571',
+          activeColor: '#ffffff',
+          shape: 'circle',
+          dotSize: 5,
+          gap: 18,
+          proximity: 160,
+          strength: 1,
+          bounce: 0.6,
+          tension: 0.4,
+          returnDuration: 0.8,
+          shockRadius: 320,
+          shockStrength: 5,
+          swell: 0.8,
+          stretch: 0.5,
+          glow: 0.55,
+          fade: 0.08,
+          opacity: 1,
+          intro: true,
+          mouseInteraction: true,
+          clickShock: true
+        });
+        dotgridMounted = true;
+      }
+
+      function mountStoryCardLightfalls() {
+        if (lightfallMounted || typeof window.mountLightfall !== 'function') return;
+        const medias = document.querySelectorAll('.story-card-media--figure');
+        medias.forEach((media) => {
+          if (media.querySelector(':scope > .lightfall-container, :scope > canvas.lightfall-canvas')) return;
+          const host = document.createElement('div');
+          host.className = 'lightfall-container';
+          host.setAttribute('aria-hidden', 'true');
+          media.prepend(host);
+          window.mountLightfall(host, {
+            colors: ['#ffffff'],
+            backgroundColor: '#94a3b8',
+            speed: 0.3,
+            streakCount: 2,
+            streakWidth: 0.8,
+            twinkle: 0.3,
+            backgroundGlow: 0.1,
+            headGlow: 0.85,
+            bloom: 0.4,
+            mouseInteraction: true,
+            holdToWarp: false,
+            intro: true,
+            streakLength: 1,
+            density: 0.6,
+            glow: 1,
+            depth: 0.5,
+            zoom: 3,
+            mouseStrength: 0.4,
+            mouseRadius: 0.45,
+            lens: 0.5,
+            fade: 0,
+            lightMode: false,
+            opacity: 0.4
+          });
+        });
+        lightfallMounted = true;
+      }
+
+      function mountClosingLightfall() {
+        if (closingLightfallMounted || typeof window.mountLightfall !== 'function') return;
+        const host = document.getElementById('closing-lightfall');
+        if (!host) return;
+        window.mountLightfall(host, {
+          colors: ['#ffffff', '#f3e2c0', '#bfcabe'],
+          backgroundColor: '#081b08',
+          speed: 0.42,
+          streakCount: 3,
+          streakWidth: 0.75,
+          twinkle: 0.35,
+          backgroundGlow: 0.16,
+          headGlow: 0.95,
+          bloom: 0.5,
+          mouseInteraction: true,
+          holdToWarp: false,
+          intro: true,
+          streakLength: 1,
+          density: 0.85,
+          glow: 1.2,
+          depth: 0.4,
+          zoom: 2.8,
+          mouseStrength: 0.35,
+          mouseRadius: 0.5,
+          lens: 0.4,
+          fade: 0.08,
+          lightMode: false,
+          opacity: 0.58
+        });
+        closingLightfallMounted = true;
+      }
+
+      function enterPresentation() {
+        if (entered) return;
+        entered = true;
+        cover?.classList.add('is-exiting');
+        if (hub) {
+          hub.hidden = false;
+          hub.removeAttribute('hidden');
+        }
+        document.body.classList.add('cover-leaving');
+        window.setTimeout(() => {
+          if (cover) {
+            cover.setAttribute('hidden', '');
+            cover.style.display = 'none';
+          }
+          document.body.classList.remove('cover-leaving');
+          document.body.classList.add('cover-done');
+          mountTimelineDotGrid();
+          mountStoryCardLightfalls();
+          mountClosingLightfall();
+          window.dispatchEvent(new Event('resize'));
+          window.dispatchEvent(new CustomEvent('presentation:ready'));
+          if (!location.hash.startsWith('#cap-')) {
+            window.location.hash = '#timeline';
+          }
+        }, 880);
+      }
+
+      enterBtn?.addEventListener('click', (event) => {
+        event.preventDefault();
+        enterPresentation();
+      });
+
+      window.addEventListener('keydown', (event) => {
+        if (entered || document.body.classList.contains('cover-done')) return;
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          enterPresentation();
+        }
+      });
+
+      // Refresh / abertura sempre começa do zero (capa), sem retomar hash.
+      if (location.hash) {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+      entered = false;
+      if (cover) {
+        cover.removeAttribute('hidden');
+        cover.style.display = '';
+      }
+      if (hub) {
+        hub.hidden = true;
+        hub.setAttribute('hidden', '');
+      }
+      document.body.classList.remove('cover-done', 'cover-leaving');
+    })();
+  </script>
+  <script>
+    (() => {
+      let activeModal = null;
+      let modalTrigger = null;
+      let lightboxOpen = false;
+      const lightbox = document.getElementById('print-lightbox');
+      const lightboxImg = lightbox?.querySelector('.print-lightbox__img');
+      const lightboxCaption = lightbox?.querySelector('.print-lightbox__caption');
+
+      function setupCarousel(root) {
+        if (!root || root.dataset.carouselReady === '1') return;
+        const slides = Array.from(root.querySelectorAll('.modal-carousel__slide'));
+        const dots = Array.from(root.querySelectorAll('[data-carousel-dot]'));
+        if (!slides.length) return;
+
+        let index = Math.max(0, slides.findIndex((slide) => slide.classList.contains('is-active')));
+
+        function goTo(next) {
+          index = (next + slides.length) % slides.length;
+          slides.forEach((slide, i) => {
+            slide.classList.toggle('is-active', i === index);
+          });
+          dots.forEach((dot, i) => {
+            const active = i === index;
+            dot.classList.toggle('is-active', active);
+            dot.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          if (lightboxOpen) syncLightbox();
+        }
+
+        function syncLightbox() {
+          if (!lightboxImg) return;
+          const slide = slides[index];
+          const img = slide?.querySelector('img');
+          const caption = slide?.querySelector('figcaption')?.textContent || '';
+          if (!img) return;
+          lightboxImg.src = img.currentSrc || img.src;
+          lightboxImg.alt = img.alt || caption;
+          if (lightboxCaption) lightboxCaption.textContent = caption;
+        }
+
+        function openLightbox() {
+          if (!lightbox) return;
+          syncLightbox();
+          lightbox.hidden = false;
+          lightbox.removeAttribute('hidden');
+          lightbox.classList.add('is-open');
+          document.body.classList.add('lightbox-open');
+          lightboxOpen = true;
+        }
+
+        root.querySelector('[data-carousel-prev]')?.addEventListener('click', (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          goTo(index - 1);
+        });
+        root.querySelector('[data-carousel-next]')?.addEventListener('click', (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          goTo(index + 1);
+        });
+        dots.forEach((dot) => {
+          dot.addEventListener('click', (event) => {
+            event.preventDefault();
+            event.stopPropagation();
+            const target = Number(dot.getAttribute('data-carousel-dot'));
+            if (!Number.isNaN(target)) goTo(target);
+          });
+        });
+        root.querySelectorAll('[data-carousel-expand]').forEach((btn) => {
+          btn.addEventListener('click', (event) => {
+            event.preventDefault();
+            event.stopPropagation();
+            openLightbox();
+          });
+        });
+
+        root._carouselGo = goTo;
+        root._carouselIndex = () => index;
+        root._carouselExpand = openLightbox;
+        root.dataset.carouselReady = '1';
+        goTo(index);
+      }
+
+      function closeLightbox() {
+        if (!lightbox || !lightboxOpen) return;
+        lightbox.classList.remove('is-open');
+        lightbox.hidden = true;
+        lightbox.setAttribute('hidden', '');
+        document.body.classList.remove('lightbox-open');
+        lightboxOpen = false;
+      }
+
+      function openProjectModal(id, trigger) {
+        const modal = document.getElementById(id);
+        if (!modal) {
+          console.warn('[modal] não encontrado:', id);
+          return;
+        }
+        if (activeModal && activeModal !== modal) closeProjectModal();
+        activeModal = modal;
+        modalTrigger = trigger || null;
+        modal.hidden = false;
+        modal.removeAttribute('hidden');
+        modal.classList.add('is-open');
+        document.body.classList.add('modal-open');
+        const panel = modal.querySelector('.project-modal__panel');
+        const carousel = modal.querySelector('[data-carousel]');
+        if (carousel) {
+          setupCarousel(carousel);
+          carousel._carouselGo?.(0);
+        }
+        window.setTimeout(() => panel?.focus(), 0);
+      }
+
+      function closeProjectModal() {
+        closeLightbox();
+        if (!activeModal) return;
+        activeModal.classList.remove('is-open');
+        activeModal.hidden = true;
+        activeModal.setAttribute('hidden', '');
+        document.body.classList.remove('modal-open');
+        const trigger = modalTrigger;
+        activeModal = null;
+        modalTrigger = null;
+        if (trigger && typeof trigger.focus === 'function') trigger.focus();
+      }
+
+      document.addEventListener('click', (event) => {
+        const lightboxCloser = event.target.closest('[data-lightbox-close]');
+        if (lightboxCloser) {
+          event.preventDefault();
+          closeLightbox();
+          return;
+        }
+
+        if (event.target.closest('[data-lightbox-prev]')) {
+          event.preventDefault();
+          const carousel = activeModal?.querySelector('[data-carousel]');
+          carousel?._carouselGo?.(carousel._carouselIndex() - 1);
+          return;
+        }
+        if (event.target.closest('[data-lightbox-next]')) {
+          event.preventDefault();
+          const carousel = activeModal?.querySelector('[data-carousel]');
+          carousel?._carouselGo?.(carousel._carouselIndex() + 1);
+          return;
+        }
+
+        const closer = event.target.closest('[data-modal-close]');
+        if (closer) {
+          event.preventDefault();
+          closeProjectModal();
+          return;
+        }
+
+        const opener = event.target.closest('[data-modal]');
+        if (!opener) return;
+        const id = opener.getAttribute('data-modal');
+        if (!id) return;
+        event.preventDefault();
+        openProjectModal(id, opener);
+      }, true);
+
+      document.addEventListener('keydown', (event) => {
+        if (lightboxOpen) {
+          if (event.key === 'Escape') {
+            event.preventDefault();
+            event.stopPropagation();
+            closeLightbox();
+            return;
+          }
+          const carousel = activeModal?.querySelector('[data-carousel]');
+          if (carousel && typeof carousel._carouselGo === 'function') {
+            if (event.key === 'ArrowRight') {
+              event.preventDefault();
+              event.stopPropagation();
+              carousel._carouselGo(carousel._carouselIndex() + 1);
+              return;
+            }
+            if (event.key === 'ArrowLeft') {
+              event.preventDefault();
+              event.stopPropagation();
+              carousel._carouselGo(carousel._carouselIndex() - 1);
+              return;
+            }
+          }
+        }
+
+        if (!activeModal) return;
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          event.stopPropagation();
+          closeProjectModal();
+          return;
+        }
+        const carousel = activeModal.querySelector('[data-carousel]');
+        if (!carousel || typeof carousel._carouselGo !== 'function') return;
+        if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          event.stopPropagation();
+          carousel._carouselGo(carousel._carouselIndex() + 1);
+        } else if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          event.stopPropagation();
+          carousel._carouselGo(carousel._carouselIndex() - 1);
+        }
+      }, true);
+
+      window.addEventListener('presentation:hashchange', () => {
+        closeProjectModal();
+      });
+    })();
+  </script>
+</body>
+
+</html>
